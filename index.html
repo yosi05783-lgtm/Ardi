@@ -121,14 +121,19 @@
             margin-bottom: 15px;
         }
 
+        .button-container {
+            display: flex;
+            gap: 10px;
+        }
+
         .btn-add-cart {
-            width: 100%;
+            flex: 1;
             padding: 12px;
             background-color: #3498db;
             color: white;
             border: none;
             border-radius: 5px;
-            font-size: 16px;
+            font-size: 14px;
             font-weight: 600;
             cursor: pointer;
             transition: background-color 0.3s ease;
@@ -139,6 +144,31 @@
         }
 
         .btn-add-cart:active {
+            transform: scale(0.98);
+        }
+
+        .btn-buy-now {
+            flex: 1;
+            padding: 12px;
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-buy-now:hover {
+            background-color: #229954;
+        }
+
+        .btn-buy-now:active {
             transform: scale(0.98);
         }
 
@@ -167,6 +197,10 @@
                 flex-direction: column;
                 gap: 15px;
             }
+
+            .button-container {
+                flex-direction: column;
+            }
         }
     </style>
 </head>
@@ -193,9 +227,15 @@
                         Smartphone terbaru dengan spesifikasi tinggi, layar AMOLED, dan kamera 108MP
                     </div>
                     <div class="product-price">Rp 4.999.000</div>
-                    <button class="btn-add-cart" onclick="addToCart('Smartphone Pro', 4999000)">
-                        Tambah ke Keranjang
-                    </button>
+                    <div class="button-container">
+                        <button class="btn-add-cart" onclick="addToCart('Smartphone Pro', 4999000)">
+                            Tambah ke Keranjang
+                        </button>
+                        <a href="https://wa.me/628972105831?text=Halo%20Ardi%20Store%2C%20saya%20ingin%20membeli%20Smartphone%20Pro%20seharga%20Rp%204.999.000" 
+                           target="_blank" class="btn-buy-now">
+                            🛒 Beli Sekarang
+                        </a>
+                    </div>
                 </div>
             </div>
 
@@ -208,9 +248,15 @@
                         Jam tangan pintar dengan monitor detak jantung, GPS, dan baterai tahan 7 hari
                     </div>
                     <div class="product-price">Rp 2.499.000</div>
-                    <button class="btn-add-cart" onclick="addToCart('Smart Watch Ultra', 2499000)">
-                        Tambah ke Keranjang
-                    </button>
+                    <div class="button-container">
+                        <button class="btn-add-cart" onclick="addToCart('Smart Watch Ultra', 2499000)">
+                            Tambah ke Keranjang
+                        </button>
+                        <a href="https://wa.me/628972105831?text=Halo%20Ardi%20Store%2C%20saya%20ingin%20membeli%20Smart%20Watch%20Ultra%20seharga%20Rp%202.499.000" 
+                           target="_blank" class="btn-buy-now">
+                            🛒 Beli Sekarang
+                        </a>
+                    </div>
                 </div>
             </div>
 
@@ -223,9 +269,15 @@
                         Earbuds nirkabel dengan noise cancellation aktif dan suara stereo berkualitas tinggi
                     </div>
                     <div class="product-price">Rp 1.299.000</div>
-                    <button class="btn-add-cart" onclick="addToCart('Wireless Earbuds Pro', 1299000)">
-                        Tambah ke Keranjang
-                    </button>
+                    <div class="button-container">
+                        <button class="btn-add-cart" onclick="addToCart('Wireless Earbuds Pro', 1299000)">
+                            Tambah ke Keranjang
+                        </button>
+                        <a href="https://wa.me/628972105831?text=Halo%20Ardi%20Store%2C%20saya%20ingin%20membeli%20Wireless%20Earbuds%20Pro%20seharga%20Rp%201.299.000" 
+                           target="_blank" class="btn-buy-now">
+                            🛒 Beli Sekarang
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
